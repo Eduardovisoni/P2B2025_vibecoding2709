@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">androidvibecoding</string>
+    <string name="app_title">Aplicación de consumo de API</string>
+    <string name="pokemon_name_hint">Enter Pokemon Name</string>
+    <string name="search_button">Search</string>
+    <string name="pokemon_not_found">Pokémon no encontrado</string>
+</resources>

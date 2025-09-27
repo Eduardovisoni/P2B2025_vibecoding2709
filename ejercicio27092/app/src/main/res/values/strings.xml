@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">appgrock</string>
+    <string name="app_title">Aplicación de Consumo de API</string>
+    <string name="pokemon_name_hint">Ingresa el nombre del Pokémon</string>
+    <string name="search_button">Buscar</string>
+    <string name="error_message">Pokémon no encontrado o error de red</string>
+    <string name="loading_message">Cargando...</string>
+</resources>
